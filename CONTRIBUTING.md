@@ -55,6 +55,10 @@ Create a local `.env` (never commit it) only for the services you need:
 
 AI provider keys, Resend, and other optional integrations are read from environment variables where used. See the code under `src/lib/` for the exact names.
 
+## Add a news outlet
+
+If your contribution is adding a news source, follow the [news outlet guide](docs/ADDING_NEWS_SOURCES.md) for the source fields, feed categories and verification steps.
+
 ## Make a change
 
 1. Create a branch: `git checkout -b fix/short-description`.
